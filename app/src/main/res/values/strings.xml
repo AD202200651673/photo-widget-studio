@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Photo Widget Studio</string>
+    <string name="widget_small">Photo 1×1</string>
+    <string name="widget_medium">Photo 2×2</string>
+    <string name="widget_large">Photo 3×3</string>
+    <string name="widget_wide">Photo 4×2</string>
+    <string name="widget_description">Your photo in a beautiful shape</string>
+    <string name="widget_empty">Tap to choose a design</string>
+</resources>
